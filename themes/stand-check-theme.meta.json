@@ -1,0 +1,17 @@
+{
+    "$schema": "./meta.schema.json",
+    "id": "stand-check-theme",
+    "name": "Stand Check Theme",
+    "author": {
+        "name": "Aleksandr Iakimov",
+        "url": "https://github.com/Sociopacific"
+    },
+    "description": {
+        "en": "Local check testTemporary test theme from stand to verify GitHub PR creation.",
+        "ru": "Local check testTemporary test theme from stand to verify GitHub PR creation."
+    },
+    "tags": [
+        "minimal"
+    ],
+    "brandColor": "#CBFF5C"
+}
